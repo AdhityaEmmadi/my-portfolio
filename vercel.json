@@ -1,0 +1,1 @@
+{"framework":null,"installCommand":"","buildCommand":"mkdir -p build && cp portfolio-v2.html build/index.html && cp portfolio-v2.css build/styles.css && tar -xzf portfolio-v2-assets.tar.gz -C build","outputDirectory":"build"}
